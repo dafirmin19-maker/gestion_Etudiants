@@ -1,0 +1,5 @@
+.idea/
+target/
+*.iml
+gestion-etudiants/src/main/resources/application.properties
+
